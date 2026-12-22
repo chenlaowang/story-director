@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+
+# Local user data & API keys (NEVER commit)
+data/
+*.env
+.env
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
