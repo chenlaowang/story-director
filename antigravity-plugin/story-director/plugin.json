@@ -1,0 +1,17 @@
+{
+  "name": "story-director",
+  "displayName": "短故事导演台",
+  "description": "基于《老白故事课25节实战学习笔记》的交互式短故事导演工作流。每一步提供差异化剧情选项供你拍板，锁定九场施工表后逐场写出 10,000–15,000 字番茄/知乎高质量短故事，并支持 16 问成稿体检与精修。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "chenlaowang",
+    "url": "https://github.com/chenlaowang/story-director"
+  },
+  "repository": "https://github.com/chenlaowang/story-director",
+  "suggestedPrompts": [
+    "启动短故事导演台，带我写一篇 1.2 万字的知乎盐选世情反杀短故事",
+    "按番茄短故事节奏，帮我从零拍板一部规则悬疑万字短篇",
+    "用老白 16 问帮我体检并精修刚写完的短故事草稿"
+  ]
+}

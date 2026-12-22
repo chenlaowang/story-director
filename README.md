@@ -26,7 +26,24 @@
 
 ---
 
-## 快速启动
+## 两种使用方式（任选其一）
+
+### 方式一：可移植 Antigravity 插件 / 通用 Skill（零 API Key，强烈推荐）
+
+仓库内 `antigravity-plugin/story-director/` 是一个**开箱即用、可移动、可分享**的插件包（纯 JSON + Markdown），直接用 Antigravity（或其他支持 `SKILL.md` 的 Agent）自带的思考能力陪你一步步拍板、写完 10,000–15,000 字小说：
+
+```bash
+# Windows 安装到全局插件目录
+Copy-Item -Recurse "antigravity-plugin\story-director" "$env:USERPROFILE\.gemini\config\plugins\story-director"
+
+# macOS / Linux 安装到全局插件目录
+cp -r antigravity-plugin/story-director ~/.gemini/config/plugins/story-director
+```
+
+安装后在任意对话中直接说：
+> “启动短故事导演台，带我写一篇 1.2 万字的知乎盐选短故事”
+
+### 方式二：PyQt5 桌面可视化程序（支持接入 Gemini / DeepSeek 等 API）
 
 ```bash
 # 1. 克隆仓库
